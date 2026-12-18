@@ -1,0 +1,4 @@
+# Store text files with LF line endings; treat figures as binary.
+* text=auto eol=lf
+*.pdf binary
+*.png binary

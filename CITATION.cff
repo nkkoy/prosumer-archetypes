@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Uncertainty-aware prosumer archetypes from smart-meter data: code"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Ofori-Yeboah
+    given-names: Nana Kwaku Kusi
+    affiliation: "Department of Electrical and Computer Engineering, University of Alberta"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+  - family-names: Musilek
+    given-names: Petr
+    affiliation: "Department of Electrical and Computer Engineering, University of Alberta"
+    orcid: "https://orcid.org/0000-0002-7780-5048"
+repository-code: "https://github.com/nkkoy/prosumer-archetypes"
+keywords:
+  - prosumer segmentation
+  - intuitionistic fuzzy c-means
+  - smart-meter data
+  - uncertainty-aware clustering
+  - energy planning
+# Once the manuscript is published, add it here as preferred-citation (type: article).
